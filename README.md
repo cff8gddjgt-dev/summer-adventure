@@ -1,2 +1,16 @@
-# summer-adventure
-personal
+# 暑假大冒险
+
+一个有趣的暑假打卡日历，帮助小朋友养成好习惯。
+
+## 功能
+- 📅 真实的2026年7月/8月日历视图
+- ✅ 每日任务打卡
+- 🎯 经验值和升级系统
+- 🏆 成就徽章收集
+- 💾 数据自动保存在本地
+
+## 本地运行
+```bash
+python -m http.server 8888
+```
+然后访问 http://localhost:8888/pages/index.html

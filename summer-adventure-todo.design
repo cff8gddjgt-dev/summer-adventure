@@ -1,0 +1,65 @@
+{
+  "data": [
+    {
+      "id": "page-summer-adventure",
+      "type": "page",
+      "title": "Summer Adventure Todo",
+      "canvasData": {
+        "x": 36,
+        "y": -108,
+        "group": 0
+      },
+      "pageIndex": 1,
+      "interactions": [],
+      "devMetadata": {
+        "htmlSrc": "pages/index.html"
+      }
+    },
+    {
+      "id": "image-hero-banner",
+      "type": "image",
+      "title": "Hero Banner",
+      "canvasData": {
+        "x": -48,
+        "y": 1056
+      },
+      "devMetadata": {
+        "imageSrc": "assets/hero-banner.jpg"
+      }
+    },
+    {
+      "id": "image-adventure-map",
+      "type": "image",
+      "title": "Adventure Map",
+      "canvasData": {
+        "x": 372,
+        "y": 1056
+      },
+      "devMetadata": {
+        "imageSrc": "assets/adventure-map.jpg"
+      }
+    },
+    {
+      "id": "image-reward-badges",
+      "type": "image",
+      "title": "Reward Badges",
+      "canvasData": {
+        "x": 792,
+        "y": 1056
+      },
+      "devMetadata": {
+        "imageSrc": "assets/reward-badges.jpg"
+      }
+    }
+  ],
+  "config": {
+    "autoLayout": false,
+    "deviceType": "mobile",
+    "designLibrary": null,
+    "showEdge": true,
+    "windowSize": {
+      "width": 800,
+      "height": 600
+    }
+  }
+}

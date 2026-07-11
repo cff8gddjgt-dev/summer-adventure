@@ -1,0 +1,88 @@
+{
+  "project": {
+    "name": "Summer Adventure Todo List",
+    "operation": "create",
+    "deviceType": "desktop",
+    "designRead": "Kids summer todo / elementary students / playful adventure / medium density / avoid too complex navigation",
+    "designDials": {
+      "layoutVariance": 3,
+      "motionIntensity": 3,
+      "visualDensity": 2
+    }
+  },
+  "designSource": {
+    "mode": "free-explore",
+    "cssPath": "colors_and_type.css",
+    "styleConstraints": {
+      "radiusMax": 16,
+      "staticShadowAlphaMax": 0.1
+    }
+  },
+  "pages": [
+    {
+      "nodeId": "page-summer-adventure",
+      "title": "Summer Adventure Todo List",
+      "htmlSrc": "pages/index.html",
+      "pageIndex": 1,
+      "pageType": "showcase",
+      "visualNorthStar": "Adventure-themed summer todo list with map navigation, daily challenges, and reward system for kids",
+      "compositionPattern": "Hero header with adventure theme, weekly challenge cards, daily todo checklist, progress tracking, and reward badges showcase",
+      "soulElement": "Turn each task into an adventure quest with fun animations and reward badges for completion",
+      "continuityAnchors": {
+        "colorSystem": "Warm orange primary with green secondary, adventure map theme",
+        "typographySystem": "Playful display font for headers, clean sans-serif for body",
+        "shapeLanguage": "Rounded corners, card-based layout with playful shadows"
+      },
+      "imagePlan": [
+        {
+          "filename": "hero-banner.jpg",
+          "role": "critical-hero",
+          "sectionType": "hero",
+          "status": "planned"
+        },
+        {
+          "filename": "adventure-map.jpg",
+          "role": "supporting-content",
+          "sectionType": "feature",
+          "status": "planned"
+        },
+        {
+          "filename": "reward-badges.jpg",
+          "role": "supporting-content",
+          "sectionType": "feature",
+          "status": "planned"
+        }
+      ],
+      "componentPlan": {
+        "header": "Adventure themed header with title and progress overview",
+        "weeklyCards": "Weekly challenge cards with quest theme",
+        "dailyChecklist": "Daily todo items with checkbox and adventure icons",
+        "progressTracker": "Visual progress bar with XP and level system",
+        "rewardSection": "Badge showcase for completed achievements",
+        "monthTabs": "July and August tab navigation"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "filename": "hero-banner.jpg",
+      "role": "critical-hero",
+      "owningPage": "page-summer-adventure",
+      "status": "planned"
+    },
+    {
+      "filename": "adventure-map.jpg",
+      "role": "supporting-content",
+      "owningPage": "page-summer-adventure",
+      "status": "planned"
+    },
+    {
+      "filename": "reward-badges.jpg",
+      "role": "supporting-content",
+      "owningPage": "page-summer-adventure",
+      "status": "planned"
+    }
+  ],
+  "wiringPlan": [],
+  "hiddenInteractionPlan": []
+}
